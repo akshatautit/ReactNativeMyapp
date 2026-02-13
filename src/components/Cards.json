@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "desc": "Build native apps using React",
+    "img": "https://reactnative.dev/img/tiny_logo.png",
+     "title": "React Native"
+
+  },
+  {
+    "id": 2,
+    "title": "Exposure",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  },
+  {
+    "id": 3,
+    "title": "Expenses",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  },
+  {
+    "id": 4,
+    "title": "Redux",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  },{
+    "id": 5,
+   
+    "desc": "Build native apps using React",
+    "img": "https://reactnative.dev/img/tiny_logo.png",
+     "title": "React js"
+
+  },
+  {
+    "id": 6,
+    "title": "Reducess",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  },
+  {
+    "id": 7,
+    "title": "Development",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  },
+  {
+    "id": 8,
+    "title": "Expo2",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  },{
+    "id": 9,
+   
+    "desc": "Build native apps using React",
+    "img": "https://reactnative.dev/img/tiny_logo.png",
+     "title": "React Native"
+
+  },
+  {
+    "id": 10,
+    "title": " profit",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  },
+  {
+    "id": 11,
+    "title": "Losses",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  },
+  {
+    "id": 12,
+    "title": "Losses",
+    "desc": "Fast development environment",
+     "img": "https://reactnative.dev/img/tiny_logo.png"
+  }
+
+  
+]
